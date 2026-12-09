@@ -1,0 +1,53 @@
+name: notelia_ai
+description: "Notelia AI - asistente inteligente de notas y reuniones (local-first)."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.2.0
+  drift: ^2.35.4
+  drift_flutter: ^0.3.1
+  path_provider: ^2.1.6
+  path: ^1.9.1
+  record: ^7.2.0
+  audioplayers: ^6.8.1
+  sherpa_onnx: ^2.0.4
+  pdf: ^3.13.1
+  printing: ^5.15.1
+  archive: ^4.7.1
+  file_picker: ^13.6.1
+  share_plus: ^13.3.1
+  flutter_secure_storage: ^11.2.0
+  permission_handler: ^13.1.1
+  fl_chart: ^1.3.2
+  uuid: ^4.7.0
+  http: ^1.6.0
+  intl: ^0.20.2
+  wakelock_plus: ^1.8.2
+  device_info_plus: ^13.3.0
+  xml: ^7.2.0
+  crypto: ^3.0.8
+  open_filex: ^5.0.0
+  url_launcher: ^6.3.3
+  package_info_plus: ^10.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.35.3
+  build_runner: ^2.17.1
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/fonts/

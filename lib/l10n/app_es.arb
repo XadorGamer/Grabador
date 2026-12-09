@@ -1,0 +1,506 @@
+{
+  "@@locale": "es",
+  "appName": "Notelia AI",
+  "navHome": "Inicio",
+  "navLibrary": "Biblioteca",
+  "navNotes": "Notas",
+  "navTasks": "Tareas",
+  "navSettings": "Ajustes",
+  "navStats": "Estadísticas",
+  "navAssistant": "Asistente",
+  "greetingMorning": "Buenos días",
+  "greetingAfternoon": "Buenas tardes",
+  "greetingEvening": "Buenas noches",
+  "homeSubtitle": "¿Qué quieres capturar hoy?",
+  "newMeeting": "Nueva reunión",
+  "startRecording": "Iniciar grabación",
+  "recordNow": "Grabar ahora",
+  "newNote": "Nueva nota",
+  "dictateNote": "Dictar nota",
+  "importFile": "Importar archivo",
+  "aiAssistant": "Asistente IA",
+  "searchHint": "Buscar reuniones, notas, transcripciones…",
+  "recentRecordings": "Grabaciones recientes",
+  "recentDocuments": "Documentos recientes",
+  "recentNotes": "Notas recientes",
+  "pendingTasks": "Tareas pendientes",
+  "projects": "Proyectos",
+  "folders": "Carpetas",
+  "seeAll": "Ver todo",
+  "storage": "Almacenamiento",
+  "storageUsed": "{size} usados por Notelia",
+  "@storageUsed": {
+    "placeholders": {
+      "size": {
+        "type": "Object"
+      }
+    }
+  },
+  "emptyRecordings": "Aún no hay grabaciones. Pulsa «Nueva reunión» para empezar.",
+  "emptyNotes": "No hay notas.",
+  "emptyTasks": "No hay tareas pendientes.",
+  "emptyDocuments": "Todavía no se han generado documentos.",
+  "meetingDetails": "Datos de la reunión (opcional)",
+  "meetingName": "Nombre de la reunión",
+  "project": "Proyecto",
+  "noProject": "Sin proyecto",
+  "participants": "Participantes",
+  "participantsHint": "Nombres separados por comas (Nombre: cargo)",
+  "location": "Lugar o plataforma",
+  "objective": "Objetivo",
+  "meetingType": "Tipo de reunión",
+  "dateTime": "Fecha y hora",
+  "processingMode": "Modo de análisis",
+  "customInstructions": "Instrucciones personalizadas",
+  "modeBusiness": "Reunión empresarial",
+  "modeProject": "Reunión de proyecto",
+  "modeAcademic": "Clase académica",
+  "modeConference": "Conferencia",
+  "modeInterview": "Entrevista",
+  "modeBrainstorm": "Lluvia de ideas",
+  "modePersonal": "Notas personales",
+  "modeCustom": "Personalizado",
+  "consentTitle": "Aviso de consentimiento",
+  "consentBody": "Antes de grabar, informa a todos los participantes y obtén su consentimiento. Grabar sin permiso puede ser ilegal según tu país y las normas de la plataforma de reuniones.",
+  "understood": "Entendido",
+  "recording": "Grabando",
+  "paused": "En pausa",
+  "pause": "Pausar",
+  "resume": "Reanudar",
+  "stopAndSave": "Finalizar y guardar",
+  "addMarker": "Marcar momento",
+  "markerAdded": "Momento marcado en {time}",
+  "@markerAdded": {
+    "placeholders": {
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "quickNoteHint": "Escribe notas durante la grabación…",
+  "saveNote": "Guardar nota",
+  "discard": "Descartar",
+  "discardRecordingQ": "¿Descartar la grabación? El audio se eliminará.",
+  "micPermissionDenied": "Se necesita permiso de micrófono para grabar.",
+  "recordingError": "No se pudo iniciar la grabación: {error}",
+  "@recordingError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "interruptedRecordings": "Se recuperaron {count} grabaciones interrumpidas.",
+  "@interruptedRecordings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "continueRecording": "Continuar grabando",
+  "statusRecording": "Grabando",
+  "statusInterrupted": "Interrumpida",
+  "statusRecorded": "Sin transcribir",
+  "statusTranscribing": "Transcribiendo",
+  "statusTranscribed": "Transcrita",
+  "statusAnalyzed": "Analizada",
+  "tabTranscript": "Transcripción",
+  "tabSummary": "Análisis",
+  "tabNotes": "Notas",
+  "tabTasks": "Tareas",
+  "tabDocuments": "Documentos",
+  "transcribe": "Transcribir",
+  "retranscribe": "Volver a transcribir",
+  "resumeTranscription": "Reanudar transcripción",
+  "cancel": "Cancelar",
+  "transcribingProgress": "Transcribiendo… {percent}%",
+  "@transcribingProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "noModelInstalled": "No hay un modelo de transcripción descargado. Descárgalo en Ajustes › Modelos.",
+  "goToModels": "Ir a modelos",
+  "noTranscriptYet": "Esta reunión aún no tiene transcripción.",
+  "searchInTranscript": "Buscar en la transcripción",
+  "editSegment": "Editar segmento",
+  "speaker": "Interlocutor",
+  "speakerN": "Interlocutor {n}",
+  "@speakerN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "assignSpeaker": "Asignar interlocutor",
+  "renameSpeaker": "Nombre del interlocutor",
+  "noSpeaker": "Sin interlocutor",
+  "allSpeakers": "Todos",
+  "analyze": "Analizar con IA",
+  "reanalyze": "Volver a analizar",
+  "analyzing": "Analizando…",
+  "analysisNeedsTranscript": "Primero transcribe la reunión.",
+  "cloudConsentTitle": "Envío a un servicio externo",
+  "cloudConsentBody": "La transcripción se enviará a {provider}. Requiere internet y puede generar costos según tu plan. ¿Continuar?",
+  "@cloudConsentBody": {
+    "placeholders": {
+      "provider": {
+        "type": "Object"
+      }
+    }
+  },
+  "continueAction": "Continuar",
+  "useLocalInstead": "Usar análisis local",
+  "analysisVersion": "Versión del {date} · {generator}",
+  "@analysisVersion": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "generator": {
+        "type": "Object"
+      }
+    }
+  },
+  "notVerified": "No verificado en la transcripción: revisar",
+  "extractiveNotice": "Análisis local por reglas: solo frases literales de la transcripción. Configura un modelo de IA para resúmenes redactados.",
+  "secTitle": "Título sugerido",
+  "secObjective": "Objetivo",
+  "secExecutive": "Resumen ejecutivo",
+  "secDetailed": "Resumen detallado",
+  "secTopics": "Temas tratados",
+  "secKeyPoints": "Puntos importantes",
+  "secDecisions": "Decisiones",
+  "secAgreements": "Acuerdos",
+  "secProposals": "Propuestas",
+  "secProblems": "Problemas",
+  "secSolutions": "Soluciones",
+  "secCommitments": "Compromisos",
+  "secTasks": "Tareas detectadas",
+  "secQuestions": "Preguntas sin responder",
+  "secNextSteps": "Próximos pasos",
+  "secDates": "Fechas mencionadas",
+  "secConclusions": "Conclusiones",
+  "notSpecified": "No especificado",
+  "generateDocument": "Generar documento",
+  "documentType": "Tipo de documento",
+  "sections": "Secciones",
+  "options": "Opciones",
+  "documentTitle": "Título del documento",
+  "orgName": "Nombre de la organización",
+  "minutesNumber": "Número de acta",
+  "includeTimestamps": "Incluir marcas de tiempo",
+  "includeQuotes": "Incluir citas originales",
+  "includeTranscript": "Incluir transcripción completa",
+  "pageNumbers": "Numerar páginas",
+  "pageSize": "Tamaño de página",
+  "font": "Tipografía",
+  "fontSans": "Sans (Noto Sans)",
+  "fontSerif": "Serif (Noto Serif)",
+  "documentLanguage": "Idioma del documento",
+  "color": "Color",
+  "headerText": "Texto del encabezado",
+  "footerText": "Texto del pie de página",
+  "logo": "Logotipo",
+  "chooseLogo": "Elegir logotipo",
+  "removeLogo": "Quitar logotipo",
+  "preview": "Vista previa",
+  "editContent": "Editar contenido",
+  "downloadPdf": "Descargar PDF",
+  "downloadWord": "Descargar Word",
+  "saveToLibrary": "Guardar en la biblioteca",
+  "share": "Compartir",
+  "print": "Imprimir",
+  "copyContent": "Copiar contenido",
+  "regenerate": "Regenerar",
+  "moreFormats": "Más formatos",
+  "savedTo": "Guardado: {path}",
+  "@savedTo": {
+    "placeholders": {
+      "path": {
+        "type": "Object"
+      }
+    }
+  },
+  "copied": "Copiado al portapapeles",
+  "exportSubtitles": "Exportar subtítulos",
+  "exportCsv": "Exportar CSV",
+  "saveTemplate": "Guardar como plantilla",
+  "templateName": "Nombre de la plantilla",
+  "templates": "Plantillas",
+  "templateSaved": "Plantilla guardada",
+  "docMinutes": "Acta formal de reunión",
+  "docExecutive": "Resumen ejecutivo",
+  "docDetailed": "Informe detallado",
+  "docTranscript": "Transcripción completa",
+  "docAgreements": "Acuerdos y compromisos",
+  "docActionPlan": "Plan de acción",
+  "docFollowUp": "Informe de seguimiento",
+  "docAcademic": "Apuntes académicos",
+  "docRequirements": "Documento de requisitos",
+  "docCustom": "Documento personalizado",
+  "noAnalysisForDoc": "Esta reunión aún no tiene análisis: el documento solo incluirá datos básicos y transcripción.",
+  "notes": "Notas",
+  "untitledNote": "Nota sin título",
+  "noteTitle": "Título",
+  "noteBodyHint": "Escribe aquí… (Markdown: # título, - lista, - [ ] casilla)",
+  "pin": "Fijar",
+  "unpin": "Desfijar",
+  "favorite": "Favorita",
+  "archive": "Archivar",
+  "unarchive": "Desarchivar",
+  "archived": "Archivadas",
+  "delete": "Eliminar",
+  "deleteForever": "Eliminar definitivamente",
+  "restore": "Restaurar",
+  "trash": "Papelera",
+  "movedToTrash": "Movido a la papelera",
+  "undo": "Deshacer",
+  "saved": "Guardado",
+  "edit": "Editar",
+  "preview2": "Vista",
+  "aiImprove": "Mejorar redacción",
+  "aiFixSpelling": "Corregir ortografía",
+  "aiSummarize": "Resumir",
+  "aiExpand": "Ampliar",
+  "aiTranslate": "Traducir",
+  "aiOrganize": "Organizar ideas",
+  "aiToTasks": "Convertir en tareas",
+  "aiNeedsModel": "Esta función necesita un modelo de IA configurado en Ajustes.",
+  "aiResult": "Resultado de la IA",
+  "replace": "Reemplazar",
+  "insert": "Insertar",
+  "dictation": "Dictado",
+  "dictationHint": "Habla y pulsa detener para transcribir.",
+  "stop": "Detener",
+  "transcribingShort": "Transcribiendo…",
+  "linkedMeeting": "Vinculada a: {title}",
+  "@linkedMeeting": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "tasks": "Tareas",
+  "newTask": "Nueva tarea",
+  "taskTitle": "Título",
+  "description": "Descripción",
+  "assignee": "Responsable",
+  "dueDate": "Fecha límite",
+  "priority": "Prioridad",
+  "status": "Estado",
+  "reminder": "Recordatorio",
+  "priorityLow": "Baja",
+  "priorityMedium": "Media",
+  "priorityHigh": "Alta",
+  "priorityUrgent": "Urgente",
+  "statusPending": "Pendiente",
+  "statusInProgress": "En progreso",
+  "statusDone": "Completada",
+  "statusCancelled": "Cancelada",
+  "viewList": "Lista",
+  "viewKanban": "Tablero",
+  "viewCalendar": "Calendario",
+  "suggestedTasks": "Tareas sugeridas por IA ({count})",
+  "@suggestedTasks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "suggestedTasksHint": "Revisa y aprueba antes de añadirlas a tu lista.",
+  "approve": "Aprobar",
+  "approveAll": "Aprobar todas",
+  "reject": "Rechazar",
+  "fromMeeting": "De: {title}",
+  "@fromMeeting": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "noDate": "Sin fecha",
+  "overdue": "Vencida",
+  "library": "Biblioteca",
+  "meetings": "Reuniones",
+  "documents": "Documentos",
+  "sortBy": "Ordenar",
+  "sortDate": "Fecha",
+  "sortName": "Nombre",
+  "sortSize": "Tamaño",
+  "favorites": "Favoritos",
+  "all": "Todo",
+  "filterProject": "Filtrar por proyecto",
+  "newProject": "Nuevo proyecto",
+  "projectName": "Nombre del proyecto",
+  "newFolder": "Nueva carpeta",
+  "folderName": "Nombre de la carpeta",
+  "moveTo": "Mover a…",
+  "rename": "Cambiar nombre",
+  "tags": "Etiquetas",
+  "open": "Abrir",
+  "settings": "Ajustes",
+  "general": "General",
+  "yourName": "Tu nombre",
+  "language": "Idioma",
+  "systemLanguage": "Idioma del sistema",
+  "theme": "Tema",
+  "themeSystem": "Sistema",
+  "themeLight": "Claro",
+  "themeDark": "Oscuro",
+  "recordingSettings": "Grabación",
+  "quality": "Calidad",
+  "quality16": "Voz 16 kHz (recomendada, ~115 MB/h)",
+  "quality32": "Alta 32 kHz (~230 MB/h)",
+  "quality48": "Máxima 48 kHz (~345 MB/h)",
+  "microphone": "Micrófono",
+  "defaultMic": "Predeterminado del sistema",
+  "transcription": "Transcripción",
+  "transcriptionModel": "Modelo de transcripción",
+  "transcriptionLanguage": "Idioma de la transcripción",
+  "autoDetect": "Detección automática",
+  "autoTranscribe": "Transcribir automáticamente al terminar",
+  "models": "Modelos",
+  "manageModels": "Administrar modelos",
+  "download": "Descargar",
+  "installed": "Instalado",
+  "recommended": "Recomendado",
+  "use": "Usar",
+  "inUse": "En uso",
+  "modelSize": "Descarga: {size}",
+  "@modelSize": {
+    "placeholders": {
+      "size": {
+        "type": "Object"
+      }
+    }
+  },
+  "modelRam": "RAM mínima: {ram}",
+  "@modelRam": {
+    "placeholders": {
+      "ram": {
+        "type": "Object"
+      }
+    }
+  },
+  "modelSpeed": "Velocidad",
+  "modelQuality": "Calidad",
+  "desktopOnly": "Solo escritorio",
+  "deviceRam": "Memoria del dispositivo: {ram}",
+  "@deviceRam": {
+    "placeholders": {
+      "ram": {
+        "type": "Object"
+      }
+    }
+  },
+  "downloadNeedsInternet": "La descarga requiere internet. Después, la transcripción funciona sin conexión.",
+  "aiSettings": "Inteligencia artificial",
+  "aiProvider": "Proveedor de IA",
+  "aiModel": "Modelo",
+  "aiBaseUrl": "URL del servidor",
+  "apiKey": "Clave de API",
+  "apiKeySaved": "Clave guardada de forma segura",
+  "testConnection": "Probar conexión",
+  "connectionOk": "Conexión correcta",
+  "providerLocal": "Local: los datos no salen de tu equipo o red",
+  "providerCloud": "Externo: requiere internet, envía datos y puede tener costo",
+  "anthropicNote": "La API de Anthropic usa una clave de la consola de Claude; es un servicio distinto de una suscripción a Claude o Claude Code.",
+  "documentSettings": "Documentos",
+  "defaultFormat": "Formato predeterminado",
+  "storageSettings": "Almacenamiento y copias",
+  "audio": "Audio",
+  "createBackup": "Crear copia de seguridad",
+  "restoreBackup": "Restaurar copia",
+  "backupCreated": "Copia creada: {path}",
+  "@backupCreated": {
+    "placeholders": {
+      "path": {
+        "type": "Object"
+      }
+    }
+  },
+  "restoreConfirm": "Restaurar reemplazará los datos actuales. Se creará antes una copia automática. ¿Continuar?",
+  "restoreDone": "Copia restaurada. Reinicia la aplicación.",
+  "emptyTrash": "Vaciar papelera",
+  "privacy": "Privacidad y seguridad",
+  "privacyBody": "Notelia guarda tus grabaciones, transcripciones y documentos solo en este dispositivo. No hay publicidad ni rastreo. Nada se envía a servicios externos sin tu autorización.",
+  "exportAllData": "Exportar todos mis datos",
+  "deleteAllData": "Eliminar todos mis datos",
+  "deleteAllConfirm": "Se eliminarán permanentemente todas las grabaciones, notas, tareas y documentos. Esta acción no se puede deshacer. Escribe ELIMINAR para confirmar.",
+  "deleteWord": "ELIMINAR",
+  "about": "Acerca de",
+  "version": "Versión {v}",
+  "@version": {
+    "placeholders": {
+      "v": {
+        "type": "Object"
+      }
+    }
+  },
+  "licenses": "Licencias",
+  "assistantTitle": "Asistente de reuniones",
+  "assistantHint": "Pregunta sobre tus reuniones y notas…",
+  "assistantScope": "Ámbito",
+  "scopeAll": "Toda la biblioteca",
+  "scopeMeeting": "Esta reunión",
+  "scopeProject": "Proyecto",
+  "sources": "Fuentes",
+  "assistantNoModel": "Sin modelo de IA configurado: se muestran los fragmentos más relevantes encontrados.",
+  "noResults": "Sin resultados",
+  "stats": "Estadísticas",
+  "hoursRecorded": "Horas grabadas",
+  "meetingsCount": "Reuniones",
+  "notesCount": "Notas",
+  "docsCount": "Documentos",
+  "tasksPending": "Tareas pendientes",
+  "tasksDone": "Tareas completadas",
+  "weeklyActivity": "Actividad semanal (minutos grabados)",
+  "byProject": "Tiempo por proyecto",
+  "aiUsage": "Análisis por proveedor",
+  "save": "Guardar",
+  "close": "Cerrar",
+  "ok": "Aceptar",
+  "error": "Error: {message}",
+  "@error": {
+    "placeholders": {
+      "message": {
+        "type": "Object"
+      }
+    }
+  },
+  "importing": "Importando…",
+  "importDone": "Archivo importado",
+  "importUnsupported": "Formato no compatible: {ext}",
+  "@importUnsupported": {
+    "placeholders": {
+      "ext": {
+        "type": "Object"
+      }
+    }
+  },
+  "importTooLarge": "El archivo es demasiado grande (máx. 4 GB).",
+  "importCorrupt": "No se pudo leer el archivo (dañado o formato no válido).",
+  "importNoDecoder": "Para importar este formato en escritorio instala ffmpeg (o convierte el archivo a WAV).",
+  "importEmpty": "El archivo está vacío.",
+  "importAudio": "Audio o vídeo",
+  "importDocument": "Documento (TXT, MD, PDF, DOCX)",
+  "playbackSpeed": "Velocidad",
+  "markers": "Marcadores",
+  "duration": "Duración",
+  "untitledMeeting": "Reunión sin título",
+  "meetingInfo": "Información",
+  "moveToTrashQ": "¿Mover a la papelera?",
+  "liveAssistant": "Asistente durante la reunión",
+  "liveAssistantHint": "Detecta decisiones, tareas y fechas mientras grabas (consume más batería).",
+  "liveDetected": "Detectado en vivo",
+  "done": "Listo",
+  "backups": "Copias de seguridad"
+}
